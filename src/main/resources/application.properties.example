@@ -1,0 +1,18 @@
+spring.application.name=mindora
+
+# PostgreSQL Database Configuration
+# Copy this file to application.properties and fill with your credentials
+spring.datasource.url=jdbc:postgresql://your-host:5432/your-database?sslmode=require
+spring.datasource.username=your-username
+spring.datasource.password=your-password
+spring.datasource.driver-class-name=org.postgresql.Driver
+
+# JPA/Hibernate Configuration
+spring.jpa.hibernate.ddl-auto=update
+spring.jpa.show-sql=true
+spring.jpa.properties.hibernate.dialect=org.hibernate.dialect.PostgreSQLDialect
+spring.jpa.properties.hibernate.format_sql=true
+
+# Server Configuration
+server.port=8080
+
